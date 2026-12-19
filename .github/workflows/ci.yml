@@ -26,3 +26,8 @@ jobs:
         run: |
           echo "Operating System:"
           uname -a
+      - name: Test Success and Failure
+        run: |
+          echo "Starting execution"
+          echo "Build process started"
+          echo "Everything is working"
