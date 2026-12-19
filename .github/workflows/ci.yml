@@ -36,3 +36,9 @@ jobs:
           echo "Starting execution"
           echo "Something went wrong!"
           exit 1
+      - name: Run After Failure
+        if: always()
+        run: echo "I executed even after failure"
+
+      - name: Normal Step
+        run: echo "Will this execute?"
