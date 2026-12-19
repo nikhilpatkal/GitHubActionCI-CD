@@ -31,3 +31,8 @@ jobs:
           echo "Starting execution"
           echo "Build process started"
           echo "Everything is working"
+      - name: Test Failure
+        run: |
+          echo "Starting execution"
+          echo "Something went wrong!"
+          exit 1
